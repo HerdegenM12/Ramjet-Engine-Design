@@ -99,7 +99,6 @@ The MATLAB sweep fixes nozzle area. The GasTurb sweeps calculate nozzle area, an
 In Case 7, the integrated combustor path ends 548.11 K above the calculated State 3 temperature. The station calculation gives an entropy rise of 2,108.51 J/(kg·K), while integrating the specified constant-pressure relation between the same static temperatures gives 1,803.35 J/(kg·K). Halving the integration step changes the endpoint by only 0.662 K. The difference comes primarily from the two thermodynamic approximations used to construct the diagram.
 
 ## Author
-
 Matthew A. Herdegen  
 Arizona State University  
 AEE 463 — Aircraft Propulsion
